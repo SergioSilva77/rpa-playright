@@ -4,21 +4,6 @@ Este repositório contém uma infraestrutura profissional para automação web u
 
 O objetivo dessa estrutura é ser fácil de manter, altamente escalável e completamente segura contra vazamentos de memória (memory leaks) e processos de navegador travados em segundo plano.
 
----
-
-## 📂 Estrutura do Projeto
-
-A organização de pastas foi pensada para isolar a responsabilidade de cada etapa do código:
-
-- **`src/config/`**: Variáveis e configurações sistêmicas (Headless mode, Base URL).
-- **`src/core/`**: Abstrações limpas da API do Playwright.
-  - `browser_manager.py`: Inicializa e encerra o contexto do navegador de forma segura.
-  - `base_page.py`: O coração do projeto. Concentra todas as ações interativas de usuário (clicar, escrever, enviar atalhos, aguardar estados do site).
-- **`src/pages/`**: Os *Page Objects*. Cada tela do seu negócio (como o Login do PowerBI ou a Wikipedia) se torna uma classe aqui. Locators são mantidos limpos no cabeçalho, separados das ações.
-- **`main.py`**: O script principal que orquestra o fluxo.
-
----
-
 ## 🚀 Como Preparar o Ambiente
 
 Siga este passo a passo para deixar o projeto rodando na sua máquina.
